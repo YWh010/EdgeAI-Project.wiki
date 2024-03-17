@@ -1,1 +1,1 @@
-Welcome to the EdgeAI-Project wiki!
+# AI earth truck
