@@ -12,16 +12,16 @@
 所使用的偵測器如下:
 
 1.AMB82-mini<br>
-<img src="https://github.com/sudgrty0099/Final-Project/assets/162580039/c7bac9fd-1a31-4dda-bef6-061944c84d6b")
+<p><img width="30%" height="30%" src="https://github.com/sudgrty0099/Final-Project/assets/162580039/c7bac9fd-1a31-4dda-bef6-061944c84d6b"></p>
 
 2.MPU6050（加速度計和陀螺儀）<br>
-![image](https://github.com/sudgrty0099/Final-Project/assets/162580039/f4f8be36-198e-4bc8-a5bd-1d058e6b059e)
+<p><img src="https://github.com/sudgrty0099/Final-Project/assets/162580039/f4f8be36-198e-4bc8-a5bd-1d058e6b059e"></p>
 
 3.IR VL53L0X（紅外線測距模組）<br>
-![image](https://github.com/sudgrty0099/Final-Project/assets/162580039/3ad66905-1351-4bab-bfd4-1aca86bc4550)
+<p><img src="https://github.com/sudgrty0099/Final-Project/assets/162580039/3ad66905-1351-4bab-bfd4-1aca86bc4550"></p>
 
 4.SSD1306（顯示模組）<br>
-![image](https://github.com/sudgrty0099/Final-Project/assets/162580039/3f582cd2-a75f-445b-9857-8fa739fcab32)
+<p><img width="20%" height="20%" src="https://github.com/sudgrty0099/Final-Project/assets/162580039/3f582cd2-a75f-445b-9857-8fa739fcab32"></p>
 
 5.鏡頭（影像處理和串流）<br>
-![image](https://github.com/sudgrty0099/Final-Project/assets/162580039/02663f9b-ad58-4474-b901-7e96055d7591)
+<p><img src="https://github.com/sudgrty0099/Final-Project/assets/162580039/02663f9b-ad58-4474-b901-7e96055d7591"></p>
